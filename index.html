@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Loading...</title>
+</head>
+<body>
+  <script>
+    fetch("./evasionhtml")
+      .then((res) => {
+        if (!res.ok) throw new Error("Failed to load page.");
+        return res.text();
+      })
+      .then((html) => {
+        document.open();
+        document.write(html);
+        document.close();
+      })
+      .catch((err) => {
+        document.body.innerHTML =
+          "<h1>Could not load the project page</h1><p>" +
+          (err && err.message ? err.message : "Unknown error") +
+          "</p>";
+      });
+  </script>
+</body>
+</html>

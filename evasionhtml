@@ -1,0 +1,1199 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Évasion Auto — L'Excellence Automobile en Tunisie</title>
+  <meta name="description" content="Évasion Auto : Votre expert automobile premium en Tunisie. Achat de véhicules neufs et d'occasion, pièces de rechange certifiées et services de réparation. Plus de 15 ans d'expérience." />
+  <meta name="keywords" content="voiture tunisie, achat voiture, vente voiture occasion, pièces rechange, réparation auto, garage tunisie, évasion auto" />
+  <meta property="og:title" content="Évasion Auto — L'Excellence Automobile" />
+  <meta property="og:description" content="Votre partenaire automobile premium en Tunisie. Véhicules neufs et occasions, pièces détachées, réparations certifiées." />
+  <meta property="og:type" content="website" />
+  <link rel="canonical" href="https://evasion-auto.tn" />
+ 
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+ 
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+ 
+    :root {
+      --red: #C0392B;
+      --red-dark: #96281B;
+      --red-light: #E74C3C;
+      --black: #0D0D0D;
+      --charcoal: #1A1A1A;
+      --dark: #111111;
+      --mid: #2C2C2C;
+      --grey: #6B7280;
+      --light-grey: #9CA3AF;
+      --off-white: #F5F4F0;
+      --white: #FFFFFF;
+      --cream: #FAF9F6;
+      --gold: #C9A84C;
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-body: 'DM Sans', system-ui, sans-serif;
+      --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.06);
+      --shadow-md: 0 4px 16px rgba(0,0,0,0.1), 0 2px 6px rgba(0,0,0,0.08);
+      --shadow-lg: 0 20px 60px rgba(0,0,0,0.15);
+      --shadow-xl: 0 40px 100px rgba(0,0,0,0.2);
+    }
+ 
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body { font-family: var(--font-body); background: var(--white); color: var(--charcoal); overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+ 
+    /* ─── ANIMATIONS ─── */
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(32px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes slideRight { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+    @keyframes scrollBounce { 0%, 100% { transform: translateX(-50%) translateY(0); } 50% { transform: translateX(-50%) translateY(8px); } }
+    @keyframes countUp { from { opacity: 0; transform: scale(0.8); } to { opacity: 1; transform: scale(1); } }
+    @keyframes shimmer { 0% { background-position: -200% 0; } 100% { background-position: 200% 0; } }
+ 
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+    .reveal-delay-4 { transition-delay: 0.4s; }
+    .reveal-delay-5 { transition-delay: 0.5s; }
+    .reveal-delay-6 { transition-delay: 0.6s; }
+ 
+    /* ─── UTILITIES ─── */
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    @media (min-width: 768px) { .container { padding: 0 40px; } }
+    @media (min-width: 1200px) { .container { padding: 0 48px; } }
+ 
+    .section { padding: 100px 0; }
+    @media (max-width: 768px) { .section { padding: 64px 0; } }
+ 
+    .label { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--red); margin-bottom: 16px; }
+ 
+    .section-title { font-family: var(--font-display); font-size: clamp(2.4rem, 5vw, 3.8rem); font-weight: 600; line-height: 1.1; color: var(--charcoal); }
+    .section-title em { font-style: italic; color: var(--red); }
+ 
+    .section-sub { font-size: 1.05rem; color: var(--grey); line-height: 1.75; max-width: 560px; margin-top: 16px; }
+ 
+    .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 32px; border-radius: 4px; font-family: var(--font-body); font-size: 0.875rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; cursor: pointer; border: none; text-decoration: none; transition: var(--transition); white-space: nowrap; }
+    .btn-primary { background: var(--red); color: var(--white); }
+    .btn-primary:hover { background: var(--red-dark); transform: translateY(-1px); box-shadow: 0 8px 24px rgba(192,57,43,0.4); }
+    .btn-outline { background: transparent; color: var(--white); border: 1.5px solid rgba(255,255,255,0.5); }
+    .btn-outline:hover { background: rgba(255,255,255,0.1); border-color: var(--white); }
+    .btn-dark { background: var(--charcoal); color: var(--white); }
+    .btn-dark:hover { background: var(--black); transform: translateY(-1px); }
+    .btn svg { width: 16px; height: 16px; flex-shrink: 0; }
+ 
+    /* ─── NAVBAR ─── */
+    #navbar { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; padding: 24px 0; transition: all 0.4s ease; }
+    #navbar.scrolled { background: rgba(13,13,13,0.97); backdrop-filter: blur(20px); padding: 14px 0; box-shadow: 0 2px 30px rgba(0,0,0,0.4); }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; }
+    .nav-logo { display: flex; align-items: center; gap: 10px; cursor: pointer; text-decoration: none; }
+    .nav-logo-icon { width: 36px; height: 36px; background: var(--red); border-radius: 4px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .nav-logo-icon svg { width: 20px; height: 20px; fill: none; stroke: white; stroke-width: 1.8; }
+    .nav-logo-text { font-family: var(--font-display); font-size: 1.4rem; font-weight: 700; color: var(--white); letter-spacing: 0.04em; }
+    .nav-links { display: flex; align-items: center; gap: 36px; }
+    .nav-link { font-size: 0.8rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.75); text-decoration: none; transition: var(--transition); background: none; border: none; cursor: pointer; font-family: var(--font-body); }
+    .nav-link:hover { color: var(--white); }
+    .nav-cta { padding: 10px 24px; border-radius: 3px; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; background: var(--red); color: var(--white); border: none; cursor: pointer; font-family: var(--font-body); transition: var(--transition); }
+    .nav-cta:hover { background: var(--red-dark); }
+    .nav-hamburger { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 4px; }
+    .nav-hamburger span { display: block; width: 24px; height: 1.5px; background: var(--white); transition: var(--transition); border-radius: 2px; }
+    @media (max-width: 900px) {
+      .nav-links, .nav-cta { display: none; }
+      .nav-hamburger { display: flex; }
+    }
+ 
+    /* Mobile menu */
+    #mobile-menu { position: fixed; inset: 0; background: var(--black); z-index: 999; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 40px; opacity: 0; pointer-events: none; transition: opacity 0.35s ease; }
+    #mobile-menu.open { opacity: 1; pointer-events: all; }
+    .mobile-link { font-family: var(--font-display); font-size: 2.4rem; font-weight: 600; color: var(--white); text-decoration: none; background: none; border: none; cursor: pointer; font-style: italic; transition: color 0.2s; }
+    .mobile-link:hover { color: var(--red); }
+    .mobile-close { position: absolute; top: 24px; right: 24px; background: none; border: none; cursor: pointer; color: var(--white); opacity: 0.6; }
+    .mobile-close:hover { opacity: 1; }
+    .mobile-close svg { width: 28px; height: 28px; }
+ 
+    /* ─── HERO ─── */
+    #hero { position: relative; min-height: 100vh; display: flex; align-items: flex-end; padding-bottom: 100px; overflow: hidden; }
+    .hero-bg { position: absolute; inset: 0; background-image: url('https://images.unsplash.com/photo-1611016186353-9af58c69a533?w=1800&q=85&auto=format&fit=crop'); background-size: cover; background-position: center 40%; transform: scale(1.03); transition: transform 12s ease; }
+    #hero.loaded .hero-bg { transform: scale(1); }
+    .hero-overlay { position: absolute; inset: 0; background: linear-gradient(105deg, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.6) 50%, rgba(0,0,0,0.2) 100%); }
+    .hero-grain { position: absolute; inset: 0; opacity: 0.03; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E"); background-repeat: repeat; background-size: 200px; }
+    .hero-content { position: relative; z-index: 2; }
+    .hero-eyebrow { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; animation: fadeUp 0.8s ease forwards; }
+    .hero-eyebrow-line { width: 40px; height: 1.5px; background: var(--red); }
+    .hero-eyebrow-text { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(255,255,255,0.7); }
+    .hero-title { font-family: var(--font-display); font-size: clamp(3.2rem, 8vw, 7rem); font-weight: 600; color: var(--white); line-height: 0.95; margin-bottom: 28px; animation: fadeUp 0.8s 0.15s ease both; }
+    .hero-title em { display: block; font-style: italic; color: var(--red); }
+    .hero-subtitle { font-size: 1.05rem; color: rgba(255,255,255,0.65); line-height: 1.8; max-width: 440px; margin-bottom: 44px; animation: fadeUp 0.8s 0.3s ease both; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; animation: fadeUp 0.8s 0.45s ease both; }
+    .hero-scroll { position: absolute; bottom: 40px; left: 50%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 8px; cursor: pointer; z-index: 2; animation: scrollBounce 2.5s ease infinite; }
+    .hero-scroll-line { width: 1px; height: 48px; background: linear-gradient(to bottom, transparent, rgba(255,255,255,0.4)); }
+    .hero-scroll-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--red); }
+    .hero-badge { position: absolute; right: 48px; bottom: 100px; z-index: 3; animation: fadeIn 1s 0.8s ease both; }
+    @media (max-width: 768px) { .hero-badge { display: none; } }
+    .badge-ring { width: 120px; height: 120px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.2); display: flex; align-items: center; justify-content: center; flex-direction: column; text-align: center; background: rgba(255,255,255,0.06); backdrop-filter: blur(12px); }
+    .badge-ring strong { font-family: var(--font-display); font-size: 2rem; font-weight: 700; color: var(--white); line-height: 1; }
+    .badge-ring span { font-size: 0.65rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(255,255,255,0.6); margin-top: 2px; }
+ 
+    /* ─── STATS BAR ─── */
+    #stats { background: var(--charcoal); padding: 40px 0; }
+    .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; }
+    @media (max-width: 640px) { .stats-grid { grid-template-columns: repeat(2, 1fr); } }
+    .stat-item { text-align: center; padding: 24px 16px; border-right: 1px solid rgba(255,255,255,0.06); }
+    .stat-item:last-child { border-right: none; }
+    @media (max-width: 640px) { .stat-item:nth-child(2) { border-right: none; } .stat-item:nth-child(3) { border-right: 1px solid rgba(255,255,255,0.06); } }
+    .stat-value { font-family: var(--font-display); font-size: 2.6rem; font-weight: 700; color: var(--white); line-height: 1; }
+    .stat-value span { color: var(--red); }
+    .stat-label { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(255,255,255,0.4); margin-top: 6px; }
+ 
+    /* ─── CATALOG ─── */
+    #catalog { background: var(--cream); }
+    .catalog-header { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 24px; margin-bottom: 56px; }
+    .catalog-filters { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 24px; }
+    .filter-btn { padding: 8px 20px; border-radius: 40px; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; transition: var(--transition); border: 1.5px solid var(--charcoal); background: transparent; color: var(--charcoal); font-family: var(--font-body); }
+    .filter-btn.active, .filter-btn:hover { background: var(--charcoal); color: var(--white); }
+    .cars-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 24px; }
+    @media (max-width: 480px) { .cars-grid { grid-template-columns: 1fr; } }
+ 
+    .car-card { background: var(--white); border-radius: 8px; overflow: hidden; transition: var(--transition); cursor: pointer; box-shadow: var(--shadow-sm); }
+    .car-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+    .car-img-wrap { position: relative; height: 220px; overflow: hidden; }
+    .car-img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
+    .car-card:hover .car-img-wrap img { transform: scale(1.07); }
+    .car-badge { position: absolute; top: 14px; left: 14px; padding: 4px 12px; border-radius: 3px; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+    .car-badge.new { background: var(--red); color: var(--white); }
+    .car-badge.used { background: var(--charcoal); color: var(--white); }
+    .car-fav { position: absolute; top: 14px; right: 14px; width: 34px; height: 34px; border-radius: 50%; background: rgba(255,255,255,0.9); border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: var(--transition); backdrop-filter: blur(8px); }
+    .car-fav:hover { background: var(--red); color: var(--white); }
+    .car-fav svg { width: 16px; height: 16px; }
+    .car-body { padding: 22px 24px; }
+    .car-name { font-family: var(--font-display); font-size: 1.25rem; font-weight: 600; color: var(--charcoal); margin-bottom: 6px; }
+    .car-price { font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; color: var(--red); margin-bottom: 14px; }
+    .car-specs { display: flex; gap: 16px; padding: 12px 0; border-top: 1px solid var(--off-white); border-bottom: 1px solid var(--off-white); margin-bottom: 16px; }
+    .car-spec { display: flex; align-items: center; gap: 6px; font-size: 0.8rem; color: var(--grey); }
+    .car-spec svg { width: 14px; height: 14px; flex-shrink: 0; color: var(--red); }
+    .car-actions { display: flex; gap: 10px; }
+    .car-btn { flex: 1; padding: 10px; border-radius: 4px; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; cursor: pointer; border: none; font-family: var(--font-body); transition: var(--transition); }
+    .car-btn-main { background: var(--charcoal); color: var(--white); }
+    .car-btn-main:hover { background: var(--red); }
+    .car-btn-wa { background: #25D366; color: var(--white); display: flex; align-items: center; justify-content: center; gap: 6px; }
+    .car-btn-wa:hover { background: #1ebe5d; }
+    .car-btn-wa svg { width: 15px; height: 15px; }
+    .catalog-footer { text-align: center; margin-top: 56px; }
+    .load-more { display: inline-flex; align-items: center; gap: 10px; padding: 16px 40px; border: 1.5px solid var(--charcoal); border-radius: 4px; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer; background: transparent; color: var(--charcoal); font-family: var(--font-body); transition: var(--transition); }
+    .load-more:hover { background: var(--charcoal); color: var(--white); }
+ 
+    /* ─── SERVICES ─── */
+    #services { background: var(--white); }
+    .services-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; margin-bottom: 80px; }
+    @media (max-width: 900px) { .services-intro { grid-template-columns: 1fr; gap: 40px; } }
+    .services-img { position: relative; border-radius: 8px; overflow: hidden; }
+    .services-img img { width: 100%; height: 460px; object-fit: cover; display: block; }
+    .services-img-accent { position: absolute; bottom: -16px; right: -16px; width: 120px; height: 120px; background: var(--red); border-radius: 6px; z-index: -1; }
+    .services-text .section-sub { max-width: 100%; }
+    .services-list { list-style: none; margin-top: 28px; display: flex; flex-direction: column; gap: 14px; }
+    .services-list li { display: flex; align-items: center; gap: 12px; font-size: 0.93rem; color: var(--charcoal); }
+    .services-list li::before { content: ''; width: 20px; height: 20px; border-radius: 50%; background: rgba(192,57,43,0.1); border: 1.5px solid var(--red); flex-shrink: 0; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C0392B' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E"); background-size: 11px; background-position: center; background-repeat: no-repeat; }
+    .services-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; background: var(--off-white); border-radius: 8px; overflow: hidden; }
+    @media (max-width: 900px) { .services-cards { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 500px) { .services-cards { grid-template-columns: 1fr; } }
+    .service-card { background: var(--white); padding: 36px 28px; transition: var(--transition); cursor: pointer; }
+    .service-card:hover { background: var(--charcoal); }
+    .service-card:hover .svc-icon { background: var(--red); }
+    .service-card:hover .svc-icon svg { stroke: var(--white); }
+    .service-card:hover .svc-title { color: var(--white); }
+    .service-card:hover .svc-desc { color: rgba(255,255,255,0.55); }
+    .svc-icon { width: 50px; height: 50px; border-radius: 8px; background: rgba(192,57,43,0.08); display: flex; align-items: center; justify-content: center; margin-bottom: 18px; transition: var(--transition); }
+    .svc-icon svg { width: 24px; height: 24px; stroke: var(--red); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; transition: var(--transition); }
+    .svc-title { font-family: var(--font-display); font-size: 1.1rem; font-weight: 600; color: var(--charcoal); margin-bottom: 8px; transition: var(--transition); }
+    .svc-desc { font-size: 0.83rem; color: var(--grey); line-height: 1.65; transition: var(--transition); }
+ 
+    /* ─── PARTS ─── */
+    #parts { background: var(--dark); position: relative; overflow: hidden; }
+    .parts-glow { position: absolute; top: 50%; left: 30%; transform: translate(-50%,-50%); width: 600px; height: 600px; background: radial-gradient(ellipse, rgba(192,57,43,0.12) 0%, transparent 70%); pointer-events: none; }
+    .parts-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 100px; align-items: center; position: relative; z-index: 1; }
+    @media (max-width: 900px) { .parts-inner { grid-template-columns: 1fr; gap: 48px; } }
+    .parts-text .section-title { color: var(--white); }
+    .parts-text .section-sub { color: rgba(255,255,255,0.5); }
+    .parts-search { position: relative; margin-top: 32px; }
+    .parts-search input { width: 100%; padding: 16px 20px 16px 50px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 6px; color: var(--white); font-size: 0.93rem; font-family: var(--font-body); outline: none; transition: border-color 0.3s; }
+    .parts-search input::placeholder { color: rgba(255,255,255,0.3); }
+    .parts-search input:focus { border-color: var(--red); }
+    .parts-search-icon { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: rgba(255,255,255,0.4); }
+    .parts-search-icon svg { width: 20px; height: 20px; }
+    .parts-search-btn { position: absolute; right: 6px; top: 6px; bottom: 6px; padding: 0 20px; background: var(--red); color: var(--white); border: none; border-radius: 4px; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; font-family: var(--font-body); transition: var(--transition); }
+    .parts-search-btn:hover { background: var(--red-dark); }
+    .parts-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+    .parts-tag { padding: 5px 14px; border-radius: 40px; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em; color: rgba(255,255,255,0.5); border: 1px solid rgba(255,255,255,0.1); cursor: pointer; transition: var(--transition); background: transparent; font-family: var(--font-body); }
+    .parts-tag:hover { color: var(--white); border-color: var(--red); }
+    .parts-features { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 40px; }
+    .pf-item { padding: 20px; background: rgba(255,255,255,0.04); border-radius: 6px; border: 1px solid rgba(255,255,255,0.06); }
+    .pf-icon { width: 36px; height: 36px; border-radius: 6px; background: rgba(192,57,43,0.15); display: flex; align-items: center; justify-content: center; margin-bottom: 12px; }
+    .pf-icon svg { width: 18px; height: 18px; stroke: var(--red); fill: none; stroke-width: 2; }
+    .pf-title { font-size: 0.85rem; font-weight: 700; color: var(--white); margin-bottom: 4px; }
+    .pf-desc { font-size: 0.75rem; color: rgba(255,255,255,0.4); line-height: 1.5; }
+    .parts-visual { position: relative; }
+    .parts-img-main { width: 100%; border-radius: 8px; box-shadow: var(--shadow-xl); display: block; }
+    .parts-img-float { position: absolute; bottom: -24px; right: -24px; width: 160px; border-radius: 6px; box-shadow: var(--shadow-lg); border: 2px solid rgba(255,255,255,0.1); }
+    @media (max-width: 900px) { .parts-img-float { display: none; } .parts-inner { padding-bottom: 24px; } }
+ 
+    /* ─── ABOUT ─── */
+    #about { background: var(--cream); }
+    .about-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 100px; align-items: center; }
+    @media (max-width: 900px) { .about-inner { grid-template-columns: 1fr; gap: 48px; } }
+    .about-visual { position: relative; }
+    .about-img-wrap { position: relative; overflow: hidden; border-radius: 8px; }
+    .about-img-wrap img { width: 100%; height: 500px; object-fit: cover; display: block; }
+    .about-years { position: absolute; bottom: 32px; left: -32px; background: var(--red); padding: 24px 28px; border-radius: 6px; box-shadow: var(--shadow-lg); }
+    @media (max-width: 640px) { .about-years { left: 0; bottom: 0; } }
+    .about-years-num { font-family: var(--font-display); font-size: 2.8rem; font-weight: 700; color: var(--white); line-height: 1; }
+    .about-years-label { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(255,255,255,0.75); margin-top: 4px; }
+    .about-text .section-sub { max-width: 100%; }
+    .about-values { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 32px; }
+    .av-item { padding: 18px; background: var(--white); border-radius: 6px; border-left: 3px solid var(--red); }
+    .av-title { font-weight: 700; font-size: 0.9rem; color: var(--charcoal); margin-bottom: 4px; }
+    .av-desc { font-size: 0.78rem; color: var(--grey); line-height: 1.5; }
+    .about-signature { display: flex; align-items: center; gap: 16px; margin-top: 36px; padding: 20px; background: var(--white); border-radius: 6px; box-shadow: var(--shadow-sm); }
+    .about-sig-img { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; }
+    .about-sig-name { font-weight: 700; font-size: 0.9rem; color: var(--charcoal); }
+    .about-sig-role { font-size: 0.75rem; color: var(--red); font-weight: 500; }
+ 
+    /* ─── CONTACT ─── */
+    #contact { background: var(--charcoal); }
+    .contact-inner { display: grid; grid-template-columns: 5fr 7fr; gap: 80px; align-items: start; }
+    @media (max-width: 900px) { .contact-inner { grid-template-columns: 1fr; gap: 48px; } }
+    .contact-text .section-title { color: var(--white); }
+    .contact-text .section-sub { color: rgba(255,255,255,0.5); }
+    .contact-infos { display: flex; flex-direction: column; gap: 24px; margin-top: 40px; }
+    .ci-item { display: flex; align-items: flex-start; gap: 16px; }
+    .ci-icon { width: 42px; height: 42px; border-radius: 6px; background: rgba(255,255,255,0.06); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .ci-icon svg { width: 18px; height: 18px; stroke: var(--red); fill: none; stroke-width: 2; }
+    .ci-label { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--red); margin-bottom: 4px; }
+    .ci-value { font-size: 0.9rem; color: rgba(255,255,255,0.8); line-height: 1.6; }
+    .whatsapp-btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 28px; background: #25D366; color: var(--white); border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 0.85rem; letter-spacing: 0.06em; text-transform: uppercase; margin-top: 32px; transition: var(--transition); }
+    .whatsapp-btn:hover { background: #1ebe5d; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(37,211,102,0.4); }
+    .whatsapp-btn svg { width: 20px; height: 20px; }
+    .contact-form-wrap { background: var(--white); border-radius: 10px; padding: 44px 40px; }
+    @media (max-width: 480px) { .contact-form-wrap { padding: 28px 22px; } }
+    .form-title { font-family: var(--font-display); font-size: 1.6rem; font-weight: 600; color: var(--charcoal); margin-bottom: 28px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    @media (max-width: 540px) { .form-row { grid-template-columns: 1fr; } }
+    .form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+    .form-label { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--grey); }
+    .form-input, .form-select, .form-textarea { padding: 12px 14px; border-radius: 5px; border: 1.5px solid #E5E7EB; font-family: var(--font-body); font-size: 0.9rem; color: var(--charcoal); outline: none; transition: border-color 0.25s; background: var(--white); width: 100%; }
+    .form-input:focus, .form-select:focus, .form-textarea:focus { border-color: var(--red); }
+    .form-input::placeholder, .form-textarea::placeholder { color: #C0C0C0; }
+    .form-textarea { resize: vertical; min-height: 110px; }
+    .form-submit { width: 100%; padding: 15px; background: var(--red); color: var(--white); border: none; border-radius: 5px; font-family: var(--font-body); font-size: 0.85rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer; transition: var(--transition); margin-top: 8px; display: flex; align-items: center; justify-content: center; gap: 10px; }
+    .form-submit:hover { background: var(--red-dark); }
+    .form-submit svg { width: 18px; height: 18px; }
+    .form-success { display: none; text-align: center; padding: 32px; }
+    .form-success.show { display: block; }
+    .form-success-icon { width: 60px; height: 60px; border-radius: 50%; background: #ECFDF5; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; }
+    .form-success-icon svg { width: 28px; height: 28px; stroke: #10B981; fill: none; stroke-width: 2.5; }
+    .form-success-title { font-family: var(--font-display); font-size: 1.5rem; font-weight: 600; color: var(--charcoal); margin-bottom: 8px; }
+    .form-success-text { font-size: 0.9rem; color: var(--grey); }
+ 
+    /* ─── FOOTER ─── */
+    #footer { background: var(--black); padding: 72px 0 32px; }
+    .footer-top { display: grid; grid-template-columns: 2fr 1fr 1fr 1.8fr; gap: 60px; margin-bottom: 56px; }
+    @media (max-width: 900px) { .footer-top { grid-template-columns: 1fr 1fr; gap: 40px; } }
+    @media (max-width: 540px) { .footer-top { grid-template-columns: 1fr; gap: 32px; } }
+    .footer-brand p { font-size: 0.85rem; color: rgba(255,255,255,0.35); line-height: 1.75; margin-top: 16px; max-width: 260px; }
+    .footer-socials { display: flex; gap: 10px; margin-top: 20px; }
+    .social-btn { width: 36px; height: 36px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.4); transition: var(--transition); text-decoration: none; }
+    .social-btn:hover { background: var(--red); border-color: var(--red); color: var(--white); }
+    .social-btn svg { width: 15px; height: 15px; }
+    .footer-col h4 { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(255,255,255,0.5); margin-bottom: 20px; }
+    .footer-links { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+    .footer-links li a, .footer-links li button { font-size: 0.85rem; color: rgba(255,255,255,0.4); text-decoration: none; background: none; border: none; cursor: pointer; font-family: var(--font-body); transition: color 0.2s; padding: 0; }
+    .footer-links li a:hover, .footer-links li button:hover { color: var(--white); }
+    .footer-newsletter p { font-size: 0.82rem; color: rgba(255,255,255,0.35); line-height: 1.65; margin-bottom: 16px; }
+    .nl-form { display: flex; gap: 8px; }
+    .nl-input { flex: 1; padding: 11px 14px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); border-radius: 4px; color: var(--white); font-family: var(--font-body); font-size: 0.85rem; outline: none; }
+    .nl-input::placeholder { color: rgba(255,255,255,0.25); }
+    .nl-input:focus { border-color: var(--red); }
+    .nl-btn { padding: 11px 18px; background: var(--red); color: var(--white); border: none; border-radius: 4px; font-family: var(--font-body); font-weight: 700; font-size: 0.75rem; cursor: pointer; letter-spacing: 0.06em; text-transform: uppercase; transition: var(--transition); white-space: nowrap; }
+    .nl-btn:hover { background: var(--red-dark); }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.05); padding-top: 28px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; }
+    .footer-copy { font-size: 0.78rem; color: rgba(255,255,255,0.25); }
+    .footer-legal { display: flex; gap: 24px; }
+    .footer-legal a { font-size: 0.75rem; color: rgba(255,255,255,0.2); text-decoration: none; transition: color 0.2s; }
+    .footer-legal a:hover { color: rgba(255,255,255,0.5); }
+ 
+    /* ─── WHATSAPP FLOAT ─── */
+    #wa-float { position: fixed; bottom: 28px; right: 28px; z-index: 900; }
+    .wa-float-btn { width: 58px; height: 58px; border-radius: 50%; background: #25D366; box-shadow: 0 6px 24px rgba(37,211,102,0.5); display: flex; align-items: center; justify-content: center; text-decoration: none; transition: var(--transition); animation: pulse 3s ease infinite; }
+    .wa-float-btn:hover { transform: scale(1.1); box-shadow: 0 10px 32px rgba(37,211,102,0.7); animation: none; }
+    .wa-float-btn svg { width: 30px; height: 30px; }
+    .wa-tooltip { position: absolute; right: 70px; top: 50%; transform: translateY(-50%); background: var(--charcoal); color: var(--white); padding: 7px 14px; border-radius: 4px; font-size: 0.75rem; font-weight: 600; white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity 0.2s; }
+    .wa-tooltip::after { content: ''; position: absolute; left: 100%; top: 50%; transform: translateY(-50%); border: 6px solid transparent; border-left-color: var(--charcoal); }
+    #wa-float:hover .wa-tooltip { opacity: 1; }
+ 
+    /* ─── MODAL (Car detail) ─── */
+    #car-modal { position: fixed; inset: 0; z-index: 2000; display: flex; align-items: center; justify-content: center; padding: 20px; opacity: 0; pointer-events: none; transition: opacity 0.3s; }
+    #car-modal.open { opacity: 1; pointer-events: all; }
+    .modal-backdrop { position: absolute; inset: 0; background: rgba(0,0,0,0.7); backdrop-filter: blur(6px); }
+    .modal-box { position: relative; background: var(--white); border-radius: 10px; width: 100%; max-width: 760px; max-height: 90vh; overflow-y: auto; z-index: 1; animation: fadeUp 0.3s ease; }
+    .modal-img { width: 100%; height: 300px; object-fit: cover; display: block; }
+    .modal-body { padding: 36px 40px; }
+    @media (max-width: 540px) { .modal-body { padding: 24px 20px; } }
+    .modal-tag { display: inline-block; padding: 3px 12px; border-radius: 3px; font-size: 0.65rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 12px; }
+    .modal-tag.new { background: rgba(192,57,43,0.1); color: var(--red); }
+    .modal-tag.used { background: rgba(26,26,26,0.08); color: var(--charcoal); }
+    .modal-title { font-family: var(--font-display); font-size: 1.8rem; font-weight: 600; color: var(--charcoal); margin-bottom: 4px; }
+    .modal-price { font-family: var(--font-display); font-size: 2rem; font-weight: 700; color: var(--red); margin-bottom: 24px; }
+    .modal-specs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; padding: 20px; background: var(--cream); border-radius: 6px; margin-bottom: 24px; }
+    .ms-item { text-align: center; }
+    .ms-label { font-size: 0.65rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--grey); margin-bottom: 4px; }
+    .ms-value { font-size: 0.95rem; font-weight: 600; color: var(--charcoal); }
+    .modal-desc { font-size: 0.9rem; color: var(--grey); line-height: 1.75; margin-bottom: 28px; }
+    .modal-actions { display: flex; gap: 12px; }
+    .modal-close { position: absolute; top: 16px; right: 16px; width: 36px; height: 36px; border-radius: 50%; background: rgba(0,0,0,0.5); border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; color: white; transition: var(--transition); }
+    .modal-close:hover { background: var(--red); }
+    .modal-close svg { width: 16px; height: 16px; }
+ 
+    /* ─── SCROLL TO TOP ─── */
+    #scroll-top { position: fixed; bottom: 100px; right: 28px; z-index: 800; width: 44px; height: 44px; border-radius: 4px; background: var(--charcoal); border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; opacity: 0; transform: translateY(10px); transition: var(--transition); }
+    #scroll-top.show { opacity: 1; transform: translateY(0); }
+    #scroll-top:hover { background: var(--red); }
+    #scroll-top svg { width: 18px; height: 18px; stroke: white; fill: none; stroke-width: 2; }
+ 
+    /* Responsive adjustments */
+    @media (max-width: 640px) {
+      .hero-title { font-size: 3rem; }
+      .hero-actions { flex-direction: column; }
+      .hero-actions .btn { width: 100%; justify-content: center; }
+      .about-years { position: relative; left: 0; bottom: 0; display: inline-block; margin-top: 16px; }
+    }
+  </style>
+</head>
+<body>
+ 
+<!-- ─── NAVBAR ─── -->
+<nav id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a class="nav-logo" onclick="scrollToSection('hero')" href="#hero" aria-label="Évasion Auto — Accueil">
+        <div class="nav-logo-icon">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M5 17H3a2 2 0 01-2-2v-4a2 2 0 012-2h2M19 17h2a2 2 0 002-2v-4a2 2 0 00-2-2h-2M5 9l2-4h10l2 4M5 13h14M8 17v1M16 17v1"/>
+          </svg>
+        </div>
+        <span class="nav-logo-text">ÉVASION AUTO</span>
+      </a>
+      <div class="nav-links">
+        <button class="nav-link" onclick="scrollToSection('catalog')">Véhicules</button>
+        <button class="nav-link" onclick="scrollToSection('parts')">Pièces</button>
+        <button class="nav-link" onclick="scrollToSection('services')">Services</button>
+        <button class="nav-link" onclick="scrollToSection('about')">À Propos</button>
+        <button class="nav-link" onclick="scrollToSection('contact')">Contact</button>
+      </div>
+      <button class="nav-cta" onclick="scrollToSection('contact')">Prendre RDV</button>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+ 
+<!-- ─── MOBILE MENU ─── -->
+<div id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu navigation">
+  <button class="mobile-close" id="mobile-close" aria-label="Fermer le menu">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+  </button>
+  <button class="mobile-link" onclick="mobileNav('hero')">Accueil</button>
+  <button class="mobile-link" onclick="mobileNav('catalog')">Véhicules</button>
+  <button class="mobile-link" onclick="mobileNav('parts')">Pièces</button>
+  <button class="mobile-link" onclick="mobileNav('services')">Services</button>
+  <button class="mobile-link" onclick="mobileNav('about')">À Propos</button>
+  <button class="mobile-link" onclick="mobileNav('contact')">Contact</button>
+</div>
+ 
+<!-- ─── HERO ─── -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-grain"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <div class="hero-eyebrow-line"></div>
+        <div class="hero-eyebrow-text">Expert Automobile — Tunisie</div>
+      </div>
+      <h1 class="hero-title">
+        L'Excellence<br>
+        <em>Automobile</em>
+      </h1>
+      <p class="hero-subtitle">
+        Votre partenaire de confiance pour l'achat, l'entretien et les pièces de rechange. Plus de 15 ans au service de votre passion.
+      </p>
+      <div class="hero-actions">
+        <button class="btn btn-primary" onclick="scrollToSection('catalog')">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Voir les véhicules
+        </button>
+        <button class="btn btn-outline" onclick="scrollToSection('contact')">
+          Demander un devis
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="hero-badge">
+    <div class="badge-ring">
+      <strong>15</strong>
+      <span>Ans d'expertise</span>
+    </div>
+  </div>
+  <div class="hero-scroll" onclick="scrollToSection('stats')">
+    <div class="hero-scroll-line"></div>
+    <div class="hero-scroll-dot"></div>
+  </div>
+</section>
+ 
+<!-- ─── STATS ─── -->
+<section id="stats">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item reveal">
+        <div class="stat-value">1<span>,</span>500<span>+</span></div>
+        <div class="stat-label">Véhicules vendus</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-2">
+        <div class="stat-value">98<span>%</span></div>
+        <div class="stat-label">Clients satisfaits</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-3">
+        <div class="stat-value">15<span>+</span></div>
+        <div class="stat-label">Années d'expertise</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-4">
+        <div class="stat-value">5<span>k+</span></div>
+        <div class="stat-label">Pièces en stock</div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ─── CATALOG ─── -->
+<section id="catalog" class="section">
+  <div class="container">
+    <div class="catalog-header">
+      <div>
+        <span class="label reveal">Notre Inventaire</span>
+        <h2 class="section-title reveal reveal-delay-1">Véhicules <em>Sélectionnés</em></h2>
+        <p class="section-sub reveal reveal-delay-2">Une sélection rigoureuse de véhicules neufs et d'occasion, garantis et révisés par nos experts certifiés.</p>
+        <div class="catalog-filters reveal reveal-delay-3">
+          <button class="filter-btn active" data-filter="all">Tous</button>
+          <button class="filter-btn" data-filter="new">Neufs</button>
+          <button class="filter-btn" data-filter="used">Occasions</button>
+          <button class="filter-btn" data-filter="suv">SUV</button>
+          <button class="filter-btn" data-filter="sedan">Berlines</button>
+        </div>
+      </div>
+    </div>
+    <div class="cars-grid" id="cars-grid">
+      <!-- Cards injected by JS -->
+    </div>
+    <div class="catalog-footer reveal">
+      <button class="load-more" id="load-more-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+        Voir plus de véhicules
+      </button>
+    </div>
+  </div>
+</section>
+ 
+<!-- ─── SERVICES ─── -->
+<section id="services" class="section">
+  <div class="container">
+    <div class="services-intro">
+      <div class="services-img reveal">
+        <img src="https://images.unsplash.com/photo-1632823469850-2f77dd9c7f93?w=800&q=80&auto=format&fit=crop" alt="Atelier Évasion Auto — Réparation professionnelle" loading="lazy" />
+        <div class="services-img-accent"></div>
+      </div>
+      <div class="services-text">
+        <span class="label reveal">Nos Services</span>
+        <h2 class="section-title reveal reveal-delay-1">Atelier <em>Expert</em><br>Multi-Marques</h2>
+        <p class="section-sub reveal reveal-delay-2">Une expertise technique de pointe pour garantir la longévité, la sécurité et la performance de votre véhicule — toutes marques.</p>
+        <ul class="services-list reveal reveal-delay-3">
+          <li>Techniciens certifiés et expérimentés</li>
+          <li>Équipement diagnostic de dernière génération</li>
+          <li>Pièces d'origine garanties constructeur</li>
+          <li>Devis gratuit et transparent</li>
+          <li>Service de prêt de véhicule disponible</li>
+        </ul>
+        <div style="margin-top:32px" class="reveal reveal-delay-4">
+          <button class="btn btn-primary" onclick="scrollToSection('contact')">
+            Prendre rendez-vous
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="services-cards reveal">
+      <div class="service-card">
+        <div class="svc-icon">
+          <svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+        </div>
+        <div class="svc-title">Mécanique Générale</div>
+        <div class="svc-desc">Moteur, freinage, suspension, échappement. Intervention complète sur tous systèmes mécaniques.</div>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon">
+          <svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        </div>
+        <div class="svc-title">Diagnostic Électronique</div>
+        <div class="svc-desc">Analyse complète par valises professionnelles de dernière génération. Identification précise de toutes anomalies.</div>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <div class="svc-title">Entretien Périodique</div>
+        <div class="svc-desc">Vidanges, filtres, courroies et révision constructeur. Préservez vos garanties d'origine.</div>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon">
+          <svg viewBox="0 0 24 24"><bolt/><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+        </div>
+        <div class="svc-title">Expertise Électrique</div>
+        <div class="svc-desc">Circuits, alternateurs, démarreurs, systèmes hybrides et électriques haute tension.</div>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 22a9.955 9.955 0 01-5-1.338V18a3 3 0 013-3h4a3 3 0 013 3v2.662A9.955 9.955 0 0112 22z"/><path d="M12 12a4 4 0 100-8 4 4 0 000 8z"/></svg>
+        </div>
+        <div class="svc-title">Climatisation</div>
+        <div class="svc-desc">Recharge de gaz, nettoyage du circuit, détection de fuites et remplacement de composants.</div>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon">
+          <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+        </div>
+        <div class="svc-title">Batterie & Allumage</div>
+        <div class="svc-desc">Test de charge, remplacement de batterie, bougies et système d'allumage complet.</div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ─── PARTS ─── -->
+<section id="parts" class="section">
+  <div class="parts-glow"></div>
+  <div class="container">
+    <div class="parts-inner">
+      <div class="parts-text">
+        <span class="label reveal">Pièces Détachées</span>
+        <h2 class="section-title reveal reveal-delay-1">Rechange <em>Certifié</em></h2>
+        <p class="section-sub reveal reveal-delay-2">Plus de 5 000 références en stock. Pièces d'origine et équivalentes pour toutes marques, disponibles immédiatement ou sous 24h.</p>
+        <div class="parts-search reveal reveal-delay-3">
+          <div class="parts-search-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          </div>
+          <input type="text" id="parts-search-input" placeholder="Rechercher une pièce (ex: Freins BMW, Filtre Renault...)" onkeypress="handlePartsSearch(event)" />
+          <button class="parts-search-btn" onclick="doPartsSearch()">Chercher</button>
+        </div>
+        <div class="parts-tags reveal reveal-delay-4">
+          <button class="parts-tag" onclick="searchPart('Plaquettes de frein')">Plaquettes de frein</button>
+          <button class="parts-tag" onclick="searchPart('Filtre à huile')">Filtre à huile</button>
+          <button class="parts-tag" onclick="searchPart('Amortisseurs')">Amortisseurs</button>
+          <button class="parts-tag" onclick="searchPart('Courroie distribution')">Courroie distribution</button>
+          <button class="parts-tag" onclick="searchPart('Disques de frein')">Disques de frein</button>
+          <button class="parts-tag" onclick="searchPart('Bougies')">Bougies</button>
+        </div>
+        <div class="parts-features reveal reveal-delay-5">
+          <div class="pf-item">
+            <div class="pf-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <div class="pf-title">Qualité Certifiée</div>
+            <div class="pf-desc">Pièces d'origine ou équivalent homologuées constructeur.</div>
+          </div>
+          <div class="pf-item">
+            <div class="pf-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+            <div class="pf-title">Livraison Rapide</div>
+            <div class="pf-desc">Expédition sous 24h-48h pour vos urgences mécaniques.</div>
+          </div>
+          <div class="pf-item">
+            <div class="pf-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.21 2.18 2 2 0 012.18 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.09a16 16 0 006 6l.61-.61a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg></div>
+            <div class="pf-title">Conseil Expert</div>
+            <div class="pf-desc">Nos techniciens vous guident vers la pièce exacte.</div>
+          </div>
+          <div class="pf-item">
+            <div class="pf-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <div class="pf-title">Garantie Incluse</div>
+            <div class="pf-desc">Toutes pièces garanties. Retour sous 30 jours.</div>
+          </div>
+        </div>
+      </div>
+      <div class="parts-visual reveal reveal-delay-2">
+        <img class="parts-img-main" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80&auto=format&fit=crop" alt="Pièces automobiles de rechange" loading="lazy" />
+        <img class="parts-img-float" src="https://images.unsplash.com/photo-1609770231080-e321deccc34c?w=400&q=80&auto=format&fit=crop" alt="Moteur automobile" loading="lazy" />
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ─── ABOUT ─── -->
+<section id="about" class="section">
+  <div class="container">
+    <div class="about-inner">
+      <div class="about-visual reveal">
+        <div class="about-img-wrap">
+          <img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=800&q=80&auto=format&fit=crop" alt="Showroom Évasion Auto — Tunisie" loading="lazy" />
+        </div>
+        <div class="about-years">
+          <div class="about-years-num">15</div>
+          <div class="about-years-label">Ans d'expertise</div>
+        </div>
+      </div>
+      <div class="about-text">
+        <span class="label reveal">Notre Histoire</span>
+        <h2 class="section-title reveal reveal-delay-1">Passion et <em>Excellence</em><br>à votre service</h2>
+        <p class="section-sub reveal reveal-delay-2">Depuis 2009, Évasion Auto s'impose comme la référence automobile en Tunisie. Fondée sur des valeurs de transparence, de rigueur technique et de satisfaction client, notre équipe vous accompagne à chaque étape de votre projet automobile.</p>
+        <div class="about-values reveal reveal-delay-3">
+          <div class="av-item">
+            <div class="av-title">Transparence Totale</div>
+            <div class="av-desc">Origine certifiée de chaque véhicule. Pas de surprise à la livraison.</div>
+          </div>
+          <div class="av-item">
+            <div class="av-title">Expertise Certifiée</div>
+            <div class="av-desc">Techniciens formés et certifiés par les constructeurs.</div>
+          </div>
+          <div class="av-item">
+            <div class="av-title">Service Premium</div>
+            <div class="av-desc">Accompagnement personnalisé de A à Z pour chaque client.</div>
+          </div>
+          <div class="av-item">
+            <div class="av-title">SAV Garanti</div>
+            <div class="av-desc">Un suivi après-vente sérieux et réactif, toujours disponible.</div>
+          </div>
+        </div>
+        <div class="about-signature reveal reveal-delay-4">
+          <img class="about-sig-img" src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=200&q=80&auto=format&fit=crop&crop=face" alt="Directeur Évasion Auto" loading="lazy" />
+          <div>
+            <div class="about-sig-name">Karim Ben Salah</div>
+            <div class="about-sig-role">Directeur Général, Évasion Auto</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ─── CONTACT ─── -->
+<section id="contact" class="section">
+  <div class="container">
+    <div class="contact-inner">
+      <div class="contact-text">
+        <span class="label reveal">Contact</span>
+        <h2 class="section-title reveal reveal-delay-1">Parlons de votre <em>Projet</em></h2>
+        <p class="section-sub reveal reveal-delay-2">Une question sur un véhicule ? Besoin d'un devis ? Nos experts sont disponibles 6j/7 pour vous accompagner.</p>
+        <div class="contact-infos reveal reveal-delay-3">
+          <div class="ci-item">
+            <div class="ci-icon">
+              <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.21 2.18 2 2 0 012.18 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.09a16 16 0 006 6l.61-.61a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+            </div>
+            <div>
+              <div class="ci-label">Téléphone</div>
+              <div class="ci-value">+216 71 234 567<br>+216 98 765 432</div>
+            </div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-icon">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <div class="ci-label">Email</div>
+              <div class="ci-value">contact@evasion-auto.tn</div>
+            </div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-icon">
+              <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <div class="ci-label">Adresse</div>
+              <div class="ci-value">Avenue Habib Bourguiba, Tunis<br>Tunisie — 1000</div>
+            </div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-icon">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <div class="ci-label">Horaires</div>
+              <div class="ci-value">Lun–Ven : 08h30 – 19h00<br>Samedi : 09h00 – 18h00</div>
+            </div>
+          </div>
+        </div>
+        <a href="https://wa.me/21671234567?text=Bonjour%20Évasion%20Auto%2C%20j'aimerais%20obtenir%20plus%20d'informations." target="_blank" rel="noopener noreferrer" class="whatsapp-btn reveal reveal-delay-4">
+          <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp — Réponse rapide
+        </a>
+      </div>
+      <div class="contact-form-wrap reveal reveal-delay-2">
+        <h3 class="form-title">Envoyez-nous un message</h3>
+        <div id="form-body">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="f-name">Nom complet</label>
+              <input class="form-input" type="text" id="f-name" placeholder="Votre nom" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="f-phone">Téléphone</label>
+              <input class="form-input" type="tel" id="f-phone" placeholder="+216 XX XXX XXX" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="f-email">Email</label>
+            <input class="form-input" type="email" id="f-email" placeholder="votre@email.com" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="f-subject">Sujet de votre demande</label>
+            <select class="form-select" id="f-subject">
+              <option value="achat">Achat de véhicule</option>
+              <option value="reparation">Réparation & Entretien</option>
+              <option value="pieces">Pièces de rechange</option>
+              <option value="devis">Demande de devis</option>
+              <option value="autre">Autre demande</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="f-message">Votre message</label>
+            <textarea class="form-textarea" id="f-message" placeholder="Décrivez votre projet ou votre question..." required></textarea>
+          </div>
+          <button class="form-submit" onclick="submitForm()">
+            Envoyer la demande
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+        </div>
+        <div class="form-success" id="form-success">
+          <div class="form-success-icon">
+            <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <div class="form-success-title">Message envoyé !</div>
+          <div class="form-success-text">Merci pour votre message. Nous vous recontacterons dans les plus brefs délais, généralement sous 2h en jours ouvrés.</div>
+          <button class="btn btn-dark" style="margin-top:20px; font-size:0.75rem;" onclick="resetForm()">Envoyer un autre message</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ─── FOOTER ─── -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="nav-logo" style="margin-bottom:0; cursor:default; text-decoration:none; display:inline-flex; align-items:center; gap:10px;">
+          <div class="nav-logo-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" xmlns="http://www.w3.org/2000/svg"><path d="M5 17H3a2 2 0 01-2-2v-4a2 2 0 012-2h2M19 17h2a2 2 0 002-2v-4a2 2 0 00-2-2h-2M5 9l2-4h10l2 4M5 13h14M8 17v1M16 17v1"/></svg>
+          </div>
+          <span class="nav-logo-text">ÉVASION AUTO</span>
+        </div>
+        <p>Votre expert automobile de confiance en Tunisie depuis 2009. Véhicules, pièces et services de qualité.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-btn" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.41 19.1C5.12 19.56 12 19.56 12 19.56s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95 29 29 0 00.46-5.25 29 29 0 00-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><button onclick="scrollToSection('catalog')">Nos Véhicules</button></li>
+          <li><button onclick="scrollToSection('parts')">Pièces de rechange</button></li>
+          <li><button onclick="scrollToSection('services')">Services Atelier</button></li>
+          <li><button onclick="scrollToSection('about')">Notre Histoire</button></li>
+          <li><button onclick="scrollToSection('contact')">Contact</button></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul class="footer-links">
+          <li><a href="#">Mécanique Générale</a></li>
+          <li><a href="#">Diagnostic Électronique</a></li>
+          <li><a href="#">Entretien Périodique</a></li>
+          <li><a href="#">Climatisation</a></li>
+          <li><a href="#">Expertise Électrique</a></li>
+          <li><a href="#">Batterie & Allumage</a></li>
+        </ul>
+      </div>
+      <div class="footer-newsletter footer-col">
+        <h4>Newsletter</h4>
+        <p>Recevez nos offres exclusives et les nouveautés en avant-première.</p>
+        <div class="nl-form">
+          <input class="nl-input" type="email" id="nl-email" placeholder="votre@email.com" />
+          <button class="nl-btn" onclick="subscribeNewsletter()">OK</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">&copy; <span id="footer-year"></span> Évasion Auto. Tous droits réservés.</span>
+      <div class="footer-legal">
+        <a href="#">Mentions légales</a>
+        <a href="#">Politique de confidentialité</a>
+        <a href="#">CGV</a>
+      </div>
+    </div>
+  </div>
+</footer>
+ 
+<!-- ─── WHATSAPP FLOAT ─── -->
+<div id="wa-float">
+  <div class="wa-tooltip">Discutons sur WhatsApp</div>
+  <a href="https://wa.me/21671234567?text=Bonjour%20Évasion%20Auto%2C%20j'aimerais%20obtenir%20plus%20d'informations." target="_blank" rel="noopener noreferrer" class="wa-float-btn" aria-label="Contacter sur WhatsApp">
+    <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+</div>
+ 
+<!-- ─── SCROLL TO TOP ─── -->
+<button id="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Retour en haut">
+  <svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+ 
+<!-- ─── CAR DETAIL MODAL ─── -->
+<div id="car-modal" role="dialog" aria-modal="true" aria-labelledby="modal-car-title">
+  <div class="modal-backdrop" onclick="closeModal()"></div>
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal()" aria-label="Fermer">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <img id="modal-img" class="modal-img" src="" alt="" />
+    <div class="modal-body">
+      <div id="modal-tag" class="modal-tag"></div>
+      <h2 id="modal-car-title" class="modal-title"></h2>
+      <div id="modal-price" class="modal-price"></div>
+      <div id="modal-specs" class="modal-specs-grid"></div>
+      <p id="modal-desc" class="modal-desc"></p>
+      <div class="modal-actions" id="modal-actions"></div>
+    </div>
+  </div>
+</div>
+ 
+<script>
+// ─── DATA ───
+const allCars = [
+  {
+    id: 1, name: 'BMW Série 5 Executive', brand: 'BMW', price: '89 500 DT', priceNum: 89500,
+    year: '2023', type: 'new', km: '800 km', fuel: 'Diesel', gearbox: 'Automatique', color: 'Gris Métallisé',
+    category: 'sedan', power: '190 ch', doors: 4,
+    desc: 'La quintessence du luxe allemand. Berline executive dotée d\'un moteur diesel 190ch, intérieur cuir nappa, toit ouvrant panoramique et pack M-Sport complet. Garantie constructeur active.',
+    img: 'https://images.unsplash.com/photo-1555215695-3004980ad54e?w=700&q=80&auto=format&fit=crop'
+  },
+  {
+    id: 2, name: 'Toyota Land Cruiser 300', brand: 'Toyota', price: '134 000 DT', priceNum: 134000,
+    year: '2022', type: 'used', km: '28 000 km', fuel: 'Diesel', gearbox: 'Automatique', color: 'Blanc Perle',
+    category: 'suv', power: '309 ch', doors: 5,
+    desc: 'Le SUV iconique par excellence. V6 diesel 309ch, système 4WD avancé, suspension pneumatique, 7 places, écran 12" et toutes les aides à la conduite. Contrôle technique OK.',
+    img: 'https://images.unsplash.com/photo-1594534475808-b18fc33b045e?w=700&q=80&auto=format&fit=crop'
+  },
+  {
+    id: 3, name: 'Peugeot 208 Allure', brand: 'Peugeot', price: '42 900 DT', priceNum: 42900,
+    year: '2024', type: 'new', km: '0 km', fuel: 'Essence', gearbox: 'Automatique', color: 'Rouge Elixir',
+    category: 'sedan', power: '130 ch', doors: 5,
+    desc: 'La citadine premium française à l\'état pur. Design i-Cockpit 3D, moteur PureTech 130ch, écran tactile 10", camera de recul et pack City intégral. Jamais immatriculée.',
+    img: 'https://images.unsplash.com/photo-1609521263047-f8f205293f24?w=700&q=80&auto=format&fit=crop'
+  },
+  {
+    id: 4, name: 'Mercedes-Benz GLE 300d', brand: 'Mercedes', price: '118 000 DT', priceNum: 118000,
+    year: '2022', type: 'used', km: '19 500 km', fuel: 'Diesel', gearbox: 'Automatique', color: 'Noir Obsidienne',
+    category: 'suv', power: '245 ch', doors: 5,
+    desc: 'Le SUV allemand alliant luxe, performance et technologie. Moteur 245ch 48V mild-hybrid, intérieur AMG Line, écran MBUX 12.3", toit panoramique et système audio Burmester.',
+    img: 'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=700&q=80&auto=format&fit=crop'
+  },
+  {
+    id: 5, name: 'Volkswagen Golf R-Line', brand: 'Volkswagen', price: '58 000 DT', priceNum: 58000,
+    year: '2023', type: 'new', km: '500 km', fuel: 'Essence', gearbox: 'Manuelle', color: 'Bleu Atlantique',
+    category: 'sedan', power: '150 ch', doors: 5,
+    desc: 'La compacte allemande la plus aboutie. Carrosserie R-Line Sport, moteur TSI 150ch, Digital Cockpit Pro, système de navigation, Park Assist et Keyless. Stock limité.',
+    img: 'https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=700&q=80&auto=format&fit=crop'
+  },
+  {
+    id: 6, name: 'Hyundai Tucson N-Line', brand: 'Hyundai', price: '73 500 DT', priceNum: 73500,
+    year: '2022', type: 'used', km: '34 000 km', fuel: 'Essence', gearbox: 'Automatique', color: 'Gris Titan',
+    category: 'suv', power: '180 ch', doors: 5,
+    desc: 'Le SUV coréen au style avant-gardiste. Pack N-Line Sport, moteur 180ch Smartstream, intérieur cuir, toit panoramique, caméra 360° et charge sans fil. Garantie jusqu\'en 2027.',
+    img: 'https://images.unsplash.com/photo-1632245889029-e406faaa34cd?w=700&q=80&auto=format&fit=crop'
+  }
+];
+ 
+let visibleCount = 3;
+let currentFilter = 'all';
+ 
+// ─── RENDER CARS ───
+function renderCars() {
+  const grid = document.getElementById('cars-grid');
+  const filtered = currentFilter === 'all' ? allCars :
+    currentFilter === 'new' || currentFilter === 'used' ? allCars.filter(c => c.type === currentFilter) :
+    allCars.filter(c => c.category === currentFilter);
+  const visible = filtered.slice(0, visibleCount);
+  
+  grid.innerHTML = visible.map((car, idx) => `
+    <div class="car-card reveal reveal-delay-${(idx % 3) + 1}" onclick="openModal(${car.id})" tabindex="0" role="button" aria-label="Voir détails ${car.name}" onkeypress="if(event.key==='Enter') openModal(${car.id})">
+      <div class="car-img-wrap">
+        <img src="${car.img}" alt="${car.name}" loading="lazy" />
+        <span class="car-badge ${car.type}">${car.type === 'new' ? 'Neuve' : 'Occasion'}</span>
+        <button class="car-fav" onclick="event.stopPropagation(); toggleFav(this)" aria-label="Ajouter aux favoris">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+        </button>
+      </div>
+      <div class="car-body">
+        <div class="car-name">${car.name}</div>
+        <div class="car-price">${car.price}</div>
+        <div class="car-specs">
+          <div class="car-spec">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            ${car.year}
+          </div>
+          <div class="car-spec">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            ${car.km}
+          </div>
+          <div class="car-spec">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            ${car.fuel}
+          </div>
+        </div>
+        <div class="car-actions">
+          <button class="car-btn car-btn-main" onclick="event.stopPropagation(); openModal(${car.id})">Voir Détails</button>
+          <a class="car-btn car-btn-wa" href="https://wa.me/21671234567?text=Bonjour%2C%20je%20suis%20intéressé(e)%20par%20le%20${encodeURIComponent(car.name)}%20à%20${encodeURIComponent(car.price)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  `).join('');
+ 
+  // Trigger reveal for new cards
+  setTimeout(() => {
+    document.querySelectorAll('#cars-grid .car-card').forEach(el => el.classList.add('visible'));
+  }, 50);
+ 
+  const filtered2 = currentFilter === 'all' ? allCars :
+    currentFilter === 'new' || currentFilter === 'used' ? allCars.filter(c => c.type === currentFilter) :
+    allCars.filter(c => c.category === currentFilter);
+  const btn = document.getElementById('load-more-btn');
+  btn.style.display = visibleCount >= filtered2.length ? 'none' : 'inline-flex';
+}
+ 
+// ─── FILTERS ───
+document.querySelectorAll('.filter-btn').forEach(btn => {
+  btn.addEventListener('click', function() {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    this.classList.add('active');
+    currentFilter = this.dataset.filter;
+    visibleCount = 3;
+    renderCars();
+  });
+});
+ 
+document.getElementById('load-more-btn').addEventListener('click', () => {
+  visibleCount += 3;
+  renderCars();
+});
+ 
+// ─── MODAL ───
+function openModal(id) {
+  const car = allCars.find(c => c.id === id);
+  if (!car) return;
+  document.getElementById('modal-img').src = car.img;
+  document.getElementById('modal-img').alt = car.name;
+  document.getElementById('modal-tag').className = `modal-tag ${car.type}`;
+  document.getElementById('modal-tag').textContent = car.type === 'new' ? 'Véhicule Neuf' : 'Véhicule d\'Occasion';
+  document.getElementById('modal-car-title').textContent = car.name;
+  document.getElementById('modal-price').textContent = car.price;
+  document.getElementById('modal-specs').innerHTML = `
+    <div class="ms-item"><div class="ms-label">Année</div><div class="ms-value">${car.year}</div></div>
+    <div class="ms-item"><div class="ms-label">Kilométrage</div><div class="ms-value">${car.km}</div></div>
+    <div class="ms-item"><div class="ms-label">Carburant</div><div class="ms-value">${car.fuel}</div></div>
+    <div class="ms-item"><div class="ms-label">Boîte</div><div class="ms-value">${car.gearbox}</div></div>
+    <div class="ms-item"><div class="ms-label">Puissance</div><div class="ms-value">${car.power}</div></div>
+    <div class="ms-item"><div class="ms-label">Couleur</div><div class="ms-value">${car.color}</div></div>
+  `;
+  document.getElementById('modal-desc').textContent = car.desc;
+  document.getElementById('modal-actions').innerHTML = `
+    <button class="btn btn-primary" onclick="scrollToSection('contact');closeModal();" style="flex:1;justify-content:center;">
+      Demander un devis
+    </button>
+    <a class="btn" style="background:#25D366;color:white;flex-shrink:0;" href="https://wa.me/21671234567?text=Bonjour%2C%20je%20suis%20intéressé(e)%20par%20${encodeURIComponent(car.name)}%20à%20${encodeURIComponent(car.price)}" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      WhatsApp
+    </a>
+  `;
+  document.getElementById('car-modal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+ 
+function closeModal() {
+  document.getElementById('car-modal').classList.remove('open');
+  document.body.style.overflow = '';
+}
+ 
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+ 
+// ─── NAVBAR ───
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 60);
+  document.getElementById('scroll-top').classList.toggle('show', window.scrollY > 400);
+}, { passive: true });
+ 
+// ─── MOBILE MENU ───
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobile-menu');
+hamburger.addEventListener('click', () => {
+  const isOpen = mobileMenu.classList.toggle('open');
+  hamburger.setAttribute('aria-expanded', isOpen);
+  document.body.style.overflow = isOpen ? 'hidden' : '';
+});
+document.getElementById('mobile-close').addEventListener('click', closeMobileMenu);
+ 
+function closeMobileMenu() {
+  mobileMenu.classList.remove('open');
+  hamburger.setAttribute('aria-expanded', 'false');
+  document.body.style.overflow = '';
+}
+ 
+function mobileNav(section) {
+  closeMobileMenu();
+  setTimeout(() => scrollToSection(section), 200);
+}
+ 
+// ─── SMOOTH SCROLL ───
+function scrollToSection(id) {
+  const el = document.getElementById(id);
+  if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+}
+ 
+// ─── HERO LOAD ANIMATION ───
+window.addEventListener('load', () => {
+  document.getElementById('hero').classList.add('loaded');
+});
+ 
+// ─── REVEAL ON SCROLL ───
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+ 
+function observeReveal() {
+  document.querySelectorAll('.reveal:not(.visible)').forEach(el => revealObserver.observe(el));
+}
+observeReveal();
+ 
+// Reobserve after catalog renders
+const catalogObserver = new MutationObserver(observeReveal);
+catalogObserver.observe(document.getElementById('cars-grid'), { childList: true });
+ 
+// ─── CONTACT FORM ───
+function submitForm() {
+  const name = document.getElementById('f-name').value.trim();
+  const email = document.getElementById('f-email').value.trim();
+  const message = document.getElementById('f-message').value.trim();
+  
+  if (!name || !email || !message) {
+    alert('Veuillez remplir tous les champs obligatoires.');
+    return;
+  }
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    alert('Veuillez entrer une adresse email valide.');
+    return;
+  }
+  
+  // Simulate sending
+  const btn = document.querySelector('.form-submit');
+  btn.textContent = 'Envoi en cours...';
+  btn.disabled = true;
+  
+  setTimeout(() => {
+    document.getElementById('form-body').style.display = 'none';
+    document.getElementById('form-success').classList.add('show');
+  }, 1200);
+}
+ 
+function resetForm() {
+  document.getElementById('form-body').style.display = 'block';
+  document.getElementById('form-success').classList.remove('show');
+  document.getElementById('f-name').value = '';
+  document.getElementById('f-email').value = '';
+  document.getElementById('f-phone').value = '';
+  document.getElementById('f-message').value = '';
+  const btn = document.querySelector('.form-submit');
+  btn.innerHTML = 'Envoyer la demande <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>';
+  btn.disabled = false;
+}
+ 
+// ─── PARTS SEARCH ───
+function handlePartsSearch(event) {
+  if (event.key === 'Enter') doPartsSearch();
+}
+ 
+function doPartsSearch() {
+  const q = document.getElementById('parts-search-input').value.trim();
+  if (q) {
+    const wa = `https://wa.me/21671234567?text=Bonjour%2C%20je%20recherche%20la%20pièce%20suivante%20:%20${encodeURIComponent(q)}`;
+    window.open(wa, '_blank', 'noopener,noreferrer');
+  }
+}
+ 
+function searchPart(name) {
+  document.getElementById('parts-search-input').value = name;
+  doPartsSearch();
+}
+ 
+// ─── NEWSLETTER ───
+function subscribeNewsletter() {
+  const email = document.getElementById('nl-email').value.trim();
+  if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    alert('Veuillez entrer une adresse email valide.');
+    return;
+  }
+  document.getElementById('nl-email').value = '';
+  const btn = document.querySelector('.nl-btn');
+  btn.textContent = '✓';
+  btn.style.background = '#10B981';
+  setTimeout(() => { btn.textContent = 'OK'; btn.style.background = ''; }, 3000);
+}
+ 
+// ─── FAV TOGGLE ───
+function toggleFav(btn) {
+  const svg = btn.querySelector('svg');
+  if (btn.classList.toggle('active')) {
+    svg.setAttribute('fill', 'currentColor');
+    btn.style.background = 'var(--red)';
+    btn.style.color = 'white';
+  } else {
+    svg.setAttribute('fill', 'none');
+    btn.style.background = '';
+    btn.style.color = '';
+  }
+}
+ 
+// ─── FOOTER YEAR ───
+document.getElementById('footer-year').textContent = new Date().getFullYear();
+ 
+// ─── INIT ───
+renderCars();
+</script>
+</body>
+</html>
+ 
